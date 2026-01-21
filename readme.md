@@ -1,5 +1,7 @@
 # Vefforritun 2, 2026, einstaklingsverkefni
 
+- [Fyrirlestur 2.1: Kynning á einstaklingsverkefni](https://youtu.be/oO_c5E2brEk)
+
 ## Lýsing
 
 Verkefnið er þríþætt:
